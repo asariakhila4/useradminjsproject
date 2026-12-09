@@ -1,0 +1,25 @@
+{
+  "paradise": [
+    {
+      "id": "2",
+      "name": "Egg Rice",
+      "image": "https://www.ericajulson.com/wp-content/uploads/2017/07/Easy-Egg-Fried-Rice-9.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Chicken rice",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuUx_dAAwrRNz3V4ALfNMIjz3306GD-MRO30n_bVc0WhfUwY6Olg-L476A&s=10"
+    },
+    {
+      "id": "4",
+      "name": "Veg Rice",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4e5_dosmTxs04PtVQiTb9iJUvPmLb1pJQ2N49kYonTsImfYsIx7nq3DA&s=10"
+    },
+    {
+      "name": "Egg Puff",
+      "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2026/03/egg-puff-recipe.jpg",
+      "id": "7RMMx3j5sHs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
